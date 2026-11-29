@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 01:55",
+  "updated_at": "2026-11-29 01:55",
   "holdings_as_of": "2026/10/31",
   "source": "基富通 FundRich TISA 專區",
   "total_count": 103,
@@ -1327,11 +1327,11 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2454 聯發科",
+            "stock": "2330 台積電",
             "diff_pct": 2.2
           },
           {
-            "stock": "2330 台積電",
+            "stock": "2454 聯發科",
             "diff_pct": 2.2
           },
           {
@@ -1805,51 +1805,6 @@
       }
     },
     {
-      "id": "ALI064",
-      "name": "【好享退-安聯積極型】安聯四季成長組合基金-P類型-新臺幣",
-      "issuer": "安聯投信",
-      "tisa_type": "好享退",
-      "category": "全球/海外股票",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 51.6,
-      "tsmc_pct": 8.7,
-      "overlap_0050_pct": 10.2,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -12.09,
-        "annual_volatility_pct": 24.61,
-        "sharpe_ratio": 1.45
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": 1.0
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 8.7
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 1.5
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 51.6%、台積電 8.7%，0050 重疊 10.2%、最大回撤 -12.09%。",
-        "radar_action_note": "年化波動度 24.61%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "CSI093",
       "name": "【好享退-國泰2049】國泰泰享退系列2049目標日期組合基金P",
       "issuer": "國泰投信",
@@ -1896,55 +1851,6 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 57.0%、台積電 7.6%，0050 重疊 10.5%、最大回撤 -17.2%。",
         "radar_action_note": "年化波動度 24.69%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "FTS092",
-      "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2037組合證券投資信託基金R類型",
-      "issuer": "TISA合作投信",
-      "tisa_type": "好好退休",
-      "category": "全球/海外股票",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 35.2,
-      "tsmc_pct": 5.1,
-      "overlap_0050_pct": 7.1,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -8.55,
-        "annual_volatility_pct": 22.54,
-        "sharpe_ratio": 2.32
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 1.4
-          },
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": 1.2
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 5.1
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 2.0
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 35.2%、台積電 5.1%，0050 重疊 7.1%、最大回撤 -8.55%。",
-        "radar_action_note": "年化波動度 22.54%，留意集中度與回撤風險。"
       }
     },
     {
@@ -1997,6 +1903,189 @@
       }
     },
     {
+      "id": "CSI105",
+      "name": "【好好退休】國泰泰享退系列２０４９目標日期組合證券投資信託基金R",
+      "issuer": "國泰投信",
+      "tisa_type": "好好退休",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 46.8,
+      "tsmc_pct": 5.0,
+      "overlap_0050_pct": 6.6,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -21.22,
+        "annual_volatility_pct": 24.63,
+        "sharpe_ratio": -0.11
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": []
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 5.0
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 1.6
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 46.8%、台積電 5.0%，0050 重疊 6.6%、最大回撤 -21.22%。",
+        "radar_action_note": "年化波動度 24.63%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "ALI064",
+      "name": "【好享退-安聯積極型】安聯四季成長組合基金-P類型-新臺幣",
+      "issuer": "安聯投信",
+      "tisa_type": "好享退",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 51.6,
+      "tsmc_pct": 8.7,
+      "overlap_0050_pct": 10.2,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -12.09,
+        "annual_volatility_pct": 24.61,
+        "sharpe_ratio": 1.45
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": 1.0
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 8.7
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 1.5
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 51.6%、台積電 8.7%，0050 重疊 10.2%、最大回撤 -12.09%。",
+        "radar_action_note": "年化波動度 24.61%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "ALI099",
+      "name": "【TISA級別】安聯四季成長組合基金-TISA類型-新臺幣",
+      "issuer": "安聯投信",
+      "tisa_type": "TISA級別",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 30.5,
+      "tsmc_pct": 6.7,
+      "overlap_0050_pct": 9.3,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -21.18,
+        "annual_volatility_pct": 23.82,
+        "sharpe_ratio": 0.93
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": 1.2
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": -1.0
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 6.7
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 2.6
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 30.5%、台積電 6.7%，0050 重疊 9.3%、最大回撤 -21.18%。",
+        "radar_action_note": "年化波動度 23.82%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "FTS092",
+      "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2037組合證券投資信託基金R類型",
+      "issuer": "TISA合作投信",
+      "tisa_type": "好好退休",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 35.2,
+      "tsmc_pct": 5.1,
+      "overlap_0050_pct": 7.1,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -8.55,
+        "annual_volatility_pct": 22.54,
+        "sharpe_ratio": 2.32
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 1.4
+          },
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": 1.2
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 5.1
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 2.0
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 35.2%、台積電 5.1%，0050 重疊 7.1%、最大回撤 -8.55%。",
+        "radar_action_note": "年化波動度 22.54%，留意集中度與回撤風險。"
+      }
+    },
+    {
       "id": "ALI088",
       "name": "【好好退休】安聯四季成長組合基金-R類型-新臺幣",
       "issuer": "安聯投信",
@@ -2046,46 +2135,6 @@
       }
     },
     {
-      "id": "CSI105",
-      "name": "【好好退休】國泰泰享退系列２０４９目標日期組合證券投資信託基金R",
-      "issuer": "國泰投信",
-      "tisa_type": "好好退休",
-      "category": "全球/海外股票",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 46.8,
-      "tsmc_pct": 5.0,
-      "overlap_0050_pct": 6.6,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -21.22,
-        "annual_volatility_pct": 24.63,
-        "sharpe_ratio": -0.11
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": []
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 5.0
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 1.6
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 46.8%、台積電 5.0%，0050 重疊 6.6%、最大回撤 -21.22%。",
-        "radar_action_note": "年化波動度 24.63%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "PRU058",
       "name": "【好好退休】玉山策略成長ETF組合證券投資信託基金－新台幣R級別",
       "issuer": "玉山投信",
@@ -2128,6 +2177,51 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 42.2%、台積電 6.9%，0050 重疊 8.5%、最大回撤 -13.18%。",
         "radar_action_note": "年化波動度 22.82%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "JPM039",
+      "name": "【好好退休】摩根環球股票收益證券投資信託基金-R類型(新臺幣)",
+      "issuer": "摩根投信",
+      "tisa_type": "好好退休",
+      "category": "債券/收益型",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 8.7,
+      "tsmc_pct": 4.2,
+      "overlap_0050_pct": 4.2,
+      "overlap_00878_pct": 3.4,
+      "risk": {
+        "max_drawdown_pct": -46.0,
+        "annual_volatility_pct": 17.71,
+        "sharpe_ratio": -4.62
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2881 富邦金",
+            "diff_pct": 0.9
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 4.2
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 3.4
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 8.7%、台積電 4.2%，0050 重疊 4.2%、最大回撤 -46.0%。",
+        "radar_action_note": "年化波動度 17.71%，留意集中度與回撤風險。"
       }
     },
     {
@@ -2225,22 +2319,112 @@
       }
     },
     {
-      "id": "ALI099",
-      "name": "【TISA級別】安聯四季成長組合基金-TISA類型-新臺幣",
-      "issuer": "安聯投信",
+      "id": "KGI089",
+      "name": "【TISA級別】凱基未來世代關鍵收息多重資產基金－新臺幣TISA（累積）",
+      "issuer": "凱基投信",
       "tisa_type": "TISA級別",
-      "category": "全球/海外股票",
+      "category": "平衡/多重資產",
       "risk_level": "RR4",
       "ter_pct": 0.0,
       "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 30.5,
-      "tsmc_pct": 6.7,
-      "overlap_0050_pct": 9.3,
+      "tech_exposure_pct": 20.4,
+      "tsmc_pct": 1.9,
+      "overlap_0050_pct": 1.9,
+      "overlap_00878_pct": 3.4,
+      "risk": {
+        "max_drawdown_pct": -15.86,
+        "annual_volatility_pct": 23.18,
+        "sharpe_ratio": 1.37
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 0.6
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 1.9
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 3.4
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 20.4%、台積電 1.9%，0050 重疊 1.9%、最大回撤 -15.86%。",
+        "radar_action_note": "年化波動度 23.18%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "FTS112",
+      "name": "【TISA級別】富蘭克林華美多重資產收益證券投資信託基金-新臺幣-TISA類型",
+      "issuer": "TISA合作投信",
+      "tisa_type": "TISA級別",
+      "category": "平衡/多重資產",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 21.7,
+      "tsmc_pct": 6.0,
+      "overlap_0050_pct": 6.0,
+      "overlap_00878_pct": 2.6,
+      "risk": {
+        "max_drawdown_pct": -12.49,
+        "annual_volatility_pct": 20.92,
+        "sharpe_ratio": 0.23
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 0.5
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 6.0
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 2.6
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 21.7%、台積電 6.0%，0050 重疊 6.0%、最大回撤 -12.49%。",
+        "radar_action_note": "年化波動度 20.92%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "ALI089",
+      "name": "【好好退休】安聯全球股票多元投資風格證券投資信託基金-R類型-新臺幣",
+      "issuer": "安聯投信",
+      "tisa_type": "好好退休",
+      "category": "全球/海外股票",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 42.9,
+      "tsmc_pct": 2.2,
+      "overlap_0050_pct": 3.9,
       "overlap_00878_pct": 0,
       "risk": {
-        "max_drawdown_pct": -21.18,
-        "annual_volatility_pct": 23.82,
-        "sharpe_ratio": 0.93
+        "max_drawdown_pct": -11.01,
+        "annual_volatility_pct": 20.45,
+        "sharpe_ratio": 1.6
       },
       "holdings_diff": {
         "added": [],
@@ -2248,10 +2432,6 @@
         "top_weight_changes": [
           {
             "stock": "2454 聯發科",
-            "diff_pct": 1.2
-          },
-          {
-            "stock": "2330 台積電",
             "diff_pct": -1.0
           }
         ]
@@ -2259,18 +2439,67 @@
       "top_holdings": [
         {
           "name": "2330 台積電",
-          "weight": 6.7
+          "weight": 2.2
         },
         {
           "name": "2454 聯發科",
-          "weight": 2.6
+          "weight": 1.7
         }
       ],
       "ai_diagnosis": {
         "style_mismatch_flag": false,
         "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 30.5%、台積電 6.7%，0050 重疊 9.3%、最大回撤 -21.18%。",
-        "radar_action_note": "年化波動度 23.82%，留意集中度與回撤風險。"
+        "plain_summary": "科技股占比 42.9%、台積電 2.2%，0050 重疊 3.9%、最大回撤 -11.01%。",
+        "radar_action_note": "年化波動度 20.45%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "CIT137",
+      "name": "【TISA級別】群益全民成長樂退組合基金TISA(累積型-新台幣)",
+      "issuer": "群益投信",
+      "tisa_type": "TISA級別",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 31.5,
+      "tsmc_pct": 3.7,
+      "overlap_0050_pct": 5.0,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -22.49,
+        "annual_volatility_pct": 22.28,
+        "sharpe_ratio": -0.49
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": 0.8
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": -0.5
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 3.7
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 1.3
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 31.5%、台積電 3.7%，0050 重疊 5.0%、最大回撤 -22.49%。",
+        "radar_action_note": "年化波動度 22.28%，留意集中度與回撤風險。"
       }
     },
     {
@@ -2421,51 +2650,6 @@
       }
     },
     {
-      "id": "JPM039",
-      "name": "【好好退休】摩根環球股票收益證券投資信託基金-R類型(新臺幣)",
-      "issuer": "摩根投信",
-      "tisa_type": "好好退休",
-      "category": "債券/收益型",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 8.7,
-      "tsmc_pct": 4.2,
-      "overlap_0050_pct": 4.2,
-      "overlap_00878_pct": 3.4,
-      "risk": {
-        "max_drawdown_pct": -46.0,
-        "annual_volatility_pct": 17.71,
-        "sharpe_ratio": -4.62
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2881 富邦金",
-            "diff_pct": 0.9
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 4.2
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 3.4
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 8.7%、台積電 4.2%，0050 重疊 4.2%、最大回撤 -46.0%。",
-        "radar_action_note": "年化波動度 17.71%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "ALI063",
       "name": "【好享退-安聯穩健型】安聯四季雙收入息組合基金-P類型(累積)-新臺幣",
       "issuer": "安聯投信",
@@ -2508,51 +2692,6 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 14.3%、台積電 3.7%，0050 重疊 3.7%、最大回撤 -11.5%。",
         "radar_action_note": "年化波動度 22.2%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "KGI089",
-      "name": "【TISA級別】凱基未來世代關鍵收息多重資產基金－新臺幣TISA（累積）",
-      "issuer": "凱基投信",
-      "tisa_type": "TISA級別",
-      "category": "平衡/多重資產",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 20.4,
-      "tsmc_pct": 1.9,
-      "overlap_0050_pct": 1.9,
-      "overlap_00878_pct": 3.4,
-      "risk": {
-        "max_drawdown_pct": -15.86,
-        "annual_volatility_pct": 23.18,
-        "sharpe_ratio": 1.37
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 0.6
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 1.9
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 3.4
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 20.4%、台積電 1.9%，0050 重疊 1.9%、最大回撤 -15.86%。",
-        "radar_action_note": "年化波動度 23.18%，留意集中度與回撤風險。"
       }
     },
     {
@@ -2605,142 +2744,52 @@
       }
     },
     {
-      "id": "FTS112",
-      "name": "【TISA級別】富蘭克林華美多重資產收益證券投資信託基金-新臺幣-TISA類型",
-      "issuer": "TISA合作投信",
-      "tisa_type": "TISA級別",
-      "category": "平衡/多重資產",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 21.7,
-      "tsmc_pct": 6.0,
-      "overlap_0050_pct": 6.0,
-      "overlap_00878_pct": 2.6,
-      "risk": {
-        "max_drawdown_pct": -12.49,
-        "annual_volatility_pct": 20.92,
-        "sharpe_ratio": 0.23
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 0.5
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 6.0
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 2.6
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 21.7%、台積電 6.0%，0050 重疊 6.0%、最大回撤 -12.49%。",
-        "radar_action_note": "年化波動度 20.92%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "ALI089",
-      "name": "【好好退休】安聯全球股票多元投資風格證券投資信託基金-R類型-新臺幣",
+      "id": "ALI087",
+      "name": "【好好退休】安聯四季雙收入息組合基金-R類型(累積)-新臺幣",
       "issuer": "安聯投信",
       "tisa_type": "好好退休",
       "category": "全球/海外股票",
       "risk_level": "RR3",
       "ter_pct": 0.0,
       "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 42.9,
-      "tsmc_pct": 2.2,
-      "overlap_0050_pct": 3.9,
+      "tech_exposure_pct": 40.4,
+      "tsmc_pct": 7.6,
+      "overlap_0050_pct": 9.4,
       "overlap_00878_pct": 0,
       "risk": {
-        "max_drawdown_pct": -11.01,
-        "annual_volatility_pct": 20.45,
-        "sharpe_ratio": 1.6
+        "max_drawdown_pct": -24.14,
+        "annual_volatility_pct": 19.7,
+        "sharpe_ratio": -1.38
       },
       "holdings_diff": {
         "added": [],
         "removed": [],
         "top_weight_changes": [
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": -1.0
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 2.2
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 1.7
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 42.9%、台積電 2.2%，0050 重疊 3.9%、最大回撤 -11.01%。",
-        "radar_action_note": "年化波動度 20.45%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "CIT137",
-      "name": "【TISA級別】群益全民成長樂退組合基金TISA(累積型-新台幣)",
-      "issuer": "群益投信",
-      "tisa_type": "TISA級別",
-      "category": "全球/海外股票",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 31.5,
-      "tsmc_pct": 3.7,
-      "overlap_0050_pct": 5.0,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -22.49,
-        "annual_volatility_pct": 22.28,
-        "sharpe_ratio": -0.49
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": 0.8
-          },
           {
             "stock": "2330 台積電",
-            "diff_pct": -0.5
+            "diff_pct": 0.9
+          },
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": -0.7
           }
         ]
       },
       "top_holdings": [
         {
           "name": "2330 台積電",
-          "weight": 3.7
+          "weight": 7.6
         },
         {
           "name": "2454 聯發科",
-          "weight": 1.3
+          "weight": 1.8
         }
       ],
       "ai_diagnosis": {
         "style_mismatch_flag": false,
         "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 31.5%、台積電 3.7%，0050 重疊 5.0%、最大回撤 -22.49%。",
-        "radar_action_note": "年化波動度 22.28%，留意集中度與回撤風險。"
+        "plain_summary": "科技股占比 40.4%、台積電 7.6%，0050 重疊 9.4%、最大回撤 -24.14%。",
+        "radar_action_note": "年化波動度 19.7%，留意集中度與回撤風險。"
       }
     },
     {
@@ -2793,100 +2842,6 @@
       }
     },
     {
-      "id": "ALI087",
-      "name": "【好好退休】安聯四季雙收入息組合基金-R類型(累積)-新臺幣",
-      "issuer": "安聯投信",
-      "tisa_type": "好好退休",
-      "category": "全球/海外股票",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 40.4,
-      "tsmc_pct": 7.6,
-      "overlap_0050_pct": 9.4,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -24.14,
-        "annual_volatility_pct": 19.7,
-        "sharpe_ratio": -1.38
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 0.9
-          },
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": -0.7
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 7.6
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 1.8
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 40.4%、台積電 7.6%，0050 重疊 9.4%、最大回撤 -24.14%。",
-        "radar_action_note": "年化波動度 19.7%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "FTS091",
-      "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2027組合證券投資信託基金R類型",
-      "issuer": "TISA合作投信",
-      "tisa_type": "好好退休",
-      "category": "全球/海外股票",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 37.1,
-      "tsmc_pct": 8.7,
-      "overlap_0050_pct": 11.7,
-      "overlap_00878_pct": 0,
-      "risk": {
-        "max_drawdown_pct": -27.36,
-        "annual_volatility_pct": 18.57,
-        "sharpe_ratio": -1.5
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": -0.6
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 8.7
-        },
-        {
-          "name": "2454 聯發科",
-          "weight": 3.0
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 37.1%、台積電 8.7%，0050 重疊 11.7%、最大回撤 -27.36%。",
-        "radar_action_note": "年化波動度 18.57%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "BRI023",
       "name": "【好好退休】貝萊德享退休系列2050目標日期組合基金-R類型",
       "issuer": "貝萊德投信",
@@ -2933,6 +2888,51 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 56.5%、台積電 3.9%，0050 重疊 6.8%、最大回撤 -25.88%。",
         "radar_action_note": "年化波動度 20.97%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "FTS091",
+      "name": "【好好退休】富蘭克林華美退休傘型證券投資信託基金之目標2027組合證券投資信託基金R類型",
+      "issuer": "TISA合作投信",
+      "tisa_type": "好好退休",
+      "category": "全球/海外股票",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 37.1,
+      "tsmc_pct": 8.7,
+      "overlap_0050_pct": 11.7,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -27.36,
+        "annual_volatility_pct": 18.57,
+        "sharpe_ratio": -1.5
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": -0.6
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 8.7
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 3.0
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 37.1%、台積電 8.7%，0050 重疊 11.7%、最大回撤 -27.36%。",
+        "radar_action_note": "年化波動度 18.57%，留意集中度與回撤風險。"
       }
     },
     {
@@ -3079,51 +3079,6 @@
       }
     },
     {
-      "id": "NOM143",
-      "name": "【好好退休】野村多元收益多重資產證券投資信託基金（Ｓ級別）",
-      "issuer": "野村投信",
-      "tisa_type": "好好退休",
-      "category": "平衡/多重資產",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 9.6,
-      "tsmc_pct": 5.6,
-      "overlap_0050_pct": 5.6,
-      "overlap_00878_pct": 3.2,
-      "risk": {
-        "max_drawdown_pct": -22.79,
-        "annual_volatility_pct": 19.73,
-        "sharpe_ratio": -1.2
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": -0.9
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 5.6
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 3.2
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 9.6%、台積電 5.6%，0050 重疊 5.6%、最大回撤 -22.79%。",
-        "radar_action_note": "年化波動度 19.73%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "YUI091",
       "name": "【好好退休】元大全球ETF穩健組合證券投資信託基金-新台幣R類型",
       "issuer": "元大投信",
@@ -3166,6 +3121,100 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 18.4%、台積電 4.7%，0050 重疊 4.7%、最大回撤 -9.26%。",
         "radar_action_note": "年化波動度 20.5%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "NOM159",
+      "name": "【TISA級別】野村多元收益多重資產基金-TISA類型",
+      "issuer": "野村投信",
+      "tisa_type": "TISA級別",
+      "category": "平衡/多重資產",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 15.8,
+      "tsmc_pct": 2.2,
+      "overlap_0050_pct": 2.2,
+      "overlap_00878_pct": 3.1,
+      "risk": {
+        "max_drawdown_pct": -26.3,
+        "annual_volatility_pct": 21.34,
+        "sharpe_ratio": -0.98
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 0.9
+          },
+          {
+            "stock": "2881 富邦金",
+            "diff_pct": -0.6
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 2.2
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 3.1
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 15.8%、台積電 2.2%，0050 重疊 2.2%、最大回撤 -26.3%。",
+        "radar_action_note": "年化波動度 21.34%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "NOM143",
+      "name": "【好好退休】野村多元收益多重資產證券投資信託基金（Ｓ級別）",
+      "issuer": "野村投信",
+      "tisa_type": "好好退休",
+      "category": "平衡/多重資產",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 9.6,
+      "tsmc_pct": 5.6,
+      "overlap_0050_pct": 5.6,
+      "overlap_00878_pct": 3.2,
+      "risk": {
+        "max_drawdown_pct": -22.79,
+        "annual_volatility_pct": 19.73,
+        "sharpe_ratio": -1.2
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2330 台積電",
+            "diff_pct": -0.9
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 5.6
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 3.2
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 9.6%、台積電 5.6%，0050 重疊 5.6%、最大回撤 -22.79%。",
+        "radar_action_note": "年化波動度 19.73%，留意集中度與回撤風險。"
       }
     },
     {
@@ -3254,55 +3303,6 @@
       }
     },
     {
-      "id": "NOM159",
-      "name": "【TISA級別】野村多元收益多重資產基金-TISA類型",
-      "issuer": "野村投信",
-      "tisa_type": "TISA級別",
-      "category": "平衡/多重資產",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 15.8,
-      "tsmc_pct": 2.2,
-      "overlap_0050_pct": 2.2,
-      "overlap_00878_pct": 3.1,
-      "risk": {
-        "max_drawdown_pct": -26.3,
-        "annual_volatility_pct": 21.34,
-        "sharpe_ratio": -0.98
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 0.9
-          },
-          {
-            "stock": "2881 富邦金",
-            "diff_pct": -0.6
-          }
-        ]
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 2.2
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 3.1
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 15.8%、台積電 2.2%，0050 重疊 2.2%、最大回撤 -26.3%。",
-        "radar_action_note": "年化波動度 21.34%，留意集中度與回撤風險。"
-      }
-    },
-    {
       "id": "CTB062",
       "name": "【TISA級別】中國信託科技趨勢多重資產證券投資信託基金-新台幣TISA",
       "issuer": "TISA合作投信",
@@ -3325,11 +3325,11 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2308 台達電",
+            "stock": "2317 鴻海",
             "diff_pct": -1.8
           },
           {
-            "stock": "2317 鴻海",
+            "stock": "2308 台達電",
             "diff_pct": -1.8
           },
           {
@@ -3413,6 +3413,46 @@
       }
     },
     {
+      "id": "CSI102",
+      "name": "【好好退休】國泰豐益債券組合證券投資信託基金R",
+      "issuer": "國泰投信",
+      "tisa_type": "好好退休",
+      "category": "債券/收益型",
+      "risk_level": "RR3",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 18.6,
+      "tsmc_pct": 4.3,
+      "overlap_0050_pct": 4.3,
+      "overlap_00878_pct": 2.2,
+      "risk": {
+        "max_drawdown_pct": -21.35,
+        "annual_volatility_pct": 23.26,
+        "sharpe_ratio": -0.0
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": []
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 4.3
+        },
+        {
+          "name": "2881 富邦金",
+          "weight": 2.2
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 18.6%、台積電 4.3%，0050 重疊 4.3%、最大回撤 -21.35%。",
+        "radar_action_note": "年化波動度 23.26%，留意集中度與回撤風險。"
+      }
+    },
+    {
       "id": "CIT128",
       "name": "【好好退休】群益全民安穩樂退組合基金R(累積型-新台幣)",
       "issuer": "群益投信",
@@ -3455,46 +3495,6 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 49.0%、台積電 6.5%，0050 重疊 9.9%、最大回撤 -10.53%。",
         "radar_action_note": "年化波動度 16.19%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "CSI102",
-      "name": "【好好退休】國泰豐益債券組合證券投資信託基金R",
-      "issuer": "國泰投信",
-      "tisa_type": "好好退休",
-      "category": "債券/收益型",
-      "risk_level": "RR3",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 18.6,
-      "tsmc_pct": 4.3,
-      "overlap_0050_pct": 4.3,
-      "overlap_00878_pct": 2.2,
-      "risk": {
-        "max_drawdown_pct": -21.35,
-        "annual_volatility_pct": 23.26,
-        "sharpe_ratio": -0.0
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": []
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 4.3
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 2.2
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 18.6%、台積電 4.3%，0050 重疊 4.3%、最大回撤 -21.35%。",
-        "radar_action_note": "年化波動度 23.26%，留意集中度與回撤風險。"
       }
     },
     {
@@ -4491,12 +4491,12 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2454 聯發科",
-            "diff_pct": -1.6
-          },
-          {
             "stock": "2330 台積電",
             "diff_pct": 1.6
+          },
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": -1.6
           },
           {
             "stock": "2308 台達電",
