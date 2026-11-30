@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29 01:51",
+  "fetched_at": "2026-11-30 01:57",
   "source": "基富通 FundRich TISA 專區",
   "source_url": "https://www.fundrich.com.tw/themeFund/promotionDetail?type=root.TISA.FundList_Web",
   "holdings_as_of": "2026/10/31",
@@ -1281,8 +1281,8 @@
     },
     {
       "id": "PBI176",
-      "name": "【TISA級別】柏瑞巨人基金-TISA類型(新臺幣)",
-      "issuer": "柏瑞投信",
+      "name": "【TISA級別】大都會巨人基金-TISA類型(新臺幣)",
+      "issuer": "TISA合作投信",
       "tisa_type": "TISA級別",
       "category": "TISA精選基金",
       "risk_level": "RR4",
@@ -1296,11 +1296,11 @@
     },
     {
       "id": "PBI177",
-      "name": "【TISA級別】柏瑞ESG量化多重資產基金-TISA類型(新臺幣)",
-      "issuer": "柏瑞投信",
+      "name": "【TISA級別】大都會ESG量化多重資產基金-TISA類型(新臺幣)",
+      "issuer": "TISA合作投信",
       "tisa_type": "TISA級別",
       "category": "TISA精選基金",
-      "risk_level": "RR3",
+      "risk_level": "RR4",
       "ter_pct": 0.0,
       "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
       "tech_exposure_pct": 0.0,
