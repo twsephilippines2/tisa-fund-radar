@@ -1,56 +1,47 @@
 {
-  "updated_at": "2026-12-01 02:39",
+  "updated_at": "2026-12-02 02:58",
   "holdings_as_of": "2026/10/31",
   "source": "基富通 FundRich TISA 專區",
   "total_count": 103,
   "funds": [
     {
-      "id": "MEG083",
-      "name": "【TISA級別】兆豐全球證券投資信託基金-TISA",
-      "issuer": "兆豐投信",
+      "id": "FUB073",
+      "name": "【TISA級別】富邦AI智能新趨勢多重資產型證券投資信託基金-TISA類型（新臺幣）",
+      "issuer": "富邦投信",
       "tisa_type": "TISA級別",
-      "category": "全球/海外股票",
+      "category": "平衡/多重資產",
       "risk_level": "RR4",
       "ter_pct": 0.0,
       "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 55.9,
-      "tsmc_pct": 3.3,
-      "overlap_0050_pct": 6.3,
-      "overlap_00878_pct": 0,
+      "tech_exposure_pct": 25.5,
+      "tsmc_pct": 3.8,
+      "overlap_0050_pct": 3.8,
+      "overlap_00878_pct": 1.8,
       "risk": {
-        "max_drawdown_pct": -20.59,
-        "annual_volatility_pct": 24.12,
-        "sharpe_ratio": -1.13
+        "max_drawdown_pct": -12.67,
+        "annual_volatility_pct": 23.58,
+        "sharpe_ratio": 0.35
       },
       "holdings_diff": {
         "added": [],
         "removed": [],
-        "top_weight_changes": [
-          {
-            "stock": "2454 聯發科",
-            "diff_pct": 1.1
-          },
-          {
-            "stock": "2330 台積電",
-            "diff_pct": 0.7
-          }
-        ]
+        "top_weight_changes": []
       },
       "top_holdings": [
         {
           "name": "2330 台積電",
-          "weight": 3.3
+          "weight": 3.8
         },
         {
-          "name": "2454 聯發科",
-          "weight": 3.0
+          "name": "2881 富邦金",
+          "weight": 1.8
         }
       ],
       "ai_diagnosis": {
         "style_mismatch_flag": false,
         "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 55.9%、台積電 3.3%，0050 重疊 6.3%、最大回撤 -20.59%。",
-        "radar_action_note": "年化波動度 24.12%，留意集中度與回撤風險。"
+        "plain_summary": "科技股占比 25.5%、台積電 3.8%，0050 重疊 3.8%、最大回撤 -12.67%。",
+        "radar_action_note": "年化波動度 23.58%，留意集中度與回撤風險。"
       }
     },
     {
@@ -202,11 +193,11 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2330 台積電",
+            "stock": "2454 聯發科",
             "diff_pct": 0.8
           },
           {
-            "stock": "2454 聯發科",
+            "stock": "2330 台積電",
             "diff_pct": 0.8
           }
         ]
@@ -1327,11 +1318,11 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2330 台積電",
+            "stock": "2454 聯發科",
             "diff_pct": 2.2
           },
           {
-            "stock": "2454 聯發科",
+            "stock": "2330 台積電",
             "diff_pct": 2.2
           },
           {
@@ -1827,12 +1818,12 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2330 台積電",
-            "diff_pct": -1.0
-          },
-          {
             "stock": "2454 聯發科",
             "diff_pct": 1.0
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": -1.0
           }
         ]
       },
@@ -4225,7 +4216,7 @@
       "issuer": "TISA合作投信",
       "tisa_type": "TISA級別",
       "category": "平衡/多重資產",
-      "risk_level": "RR4",
+      "risk_level": "RR3",
       "ter_pct": 0.0,
       "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
       "tech_exposure_pct": 27.0,
@@ -4233,9 +4224,9 @@
       "overlap_0050_pct": 4.4,
       "overlap_00878_pct": 2.6,
       "risk": {
-        "max_drawdown_pct": -9.72,
-        "annual_volatility_pct": 24.07,
-        "sharpe_ratio": 1.58
+        "max_drawdown_pct": -8.37,
+        "annual_volatility_pct": 20.49,
+        "sharpe_ratio": 1.54
       },
       "holdings_diff": {
         "added": [],
@@ -4260,8 +4251,8 @@
       "ai_diagnosis": {
         "style_mismatch_flag": false,
         "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 27.0%、台積電 4.4%，0050 重疊 4.4%、最大回撤 -9.72%。",
-        "radar_action_note": "年化波動度 24.07%，留意集中度與回撤風險。"
+        "plain_summary": "科技股占比 27.0%、台積電 4.4%，0050 重疊 4.4%、最大回撤 -8.37%。",
+        "radar_action_note": "年化波動度 20.49%，留意集中度與回撤風險。"
       }
     },
     {
@@ -4311,46 +4302,6 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 33.2%、台積電 4.8%，0050 重疊 6.6%、最大回撤 -19.02%。",
         "radar_action_note": "年化波動度 21.6%，留意集中度與回撤風險。"
-      }
-    },
-    {
-      "id": "FUB073",
-      "name": "【TISA級別】富邦AI智能新趨勢多重資產型證券投資信託基金-TISA類型（新臺幣）",
-      "issuer": "富邦投信",
-      "tisa_type": "TISA級別",
-      "category": "平衡/多重資產",
-      "risk_level": "RR4",
-      "ter_pct": 0.0,
-      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
-      "tech_exposure_pct": 25.5,
-      "tsmc_pct": 3.8,
-      "overlap_0050_pct": 3.8,
-      "overlap_00878_pct": 1.8,
-      "risk": {
-        "max_drawdown_pct": -12.67,
-        "annual_volatility_pct": 23.58,
-        "sharpe_ratio": 0.35
-      },
-      "holdings_diff": {
-        "added": [],
-        "removed": [],
-        "top_weight_changes": []
-      },
-      "top_holdings": [
-        {
-          "name": "2330 台積電",
-          "weight": 3.8
-        },
-        {
-          "name": "2881 富邦金",
-          "weight": 1.8
-        }
-      ],
-      "ai_diagnosis": {
-        "style_mismatch_flag": false,
-        "mismatch_badge": "名實相符",
-        "plain_summary": "科技股占比 25.5%、台積電 3.8%，0050 重疊 3.8%、最大回撤 -12.67%。",
-        "radar_action_note": "年化波動度 23.58%，留意集中度與回撤風險。"
       }
     },
     {
@@ -4482,12 +4433,12 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2330 台積電",
-            "diff_pct": 1.6
-          },
-          {
             "stock": "2454 聯發科",
             "diff_pct": -1.6
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 1.6
           },
           {
             "stock": "2308 台達電",
@@ -4518,6 +4469,55 @@
         "mismatch_badge": "名實相符",
         "plain_summary": "科技股占比 36.0%、台積電 6.2%，0050 重疊 16.7%、最大回撤 -8.98%。",
         "radar_action_note": "年化波動度 21.08%，留意集中度與回撤風險。"
+      }
+    },
+    {
+      "id": "MEG083",
+      "name": "【TISA級別】兆豐全球證券投資信託基金-TISA",
+      "issuer": "兆豐投信",
+      "tisa_type": "TISA級別",
+      "category": "全球/海外股票",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 55.9,
+      "tsmc_pct": 3.3,
+      "overlap_0050_pct": 6.3,
+      "overlap_00878_pct": 0,
+      "risk": {
+        "max_drawdown_pct": -20.59,
+        "annual_volatility_pct": 24.12,
+        "sharpe_ratio": -1.13
+      },
+      "holdings_diff": {
+        "added": [],
+        "removed": [],
+        "top_weight_changes": [
+          {
+            "stock": "2454 聯發科",
+            "diff_pct": 1.1
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": 0.7
+          }
+        ]
+      },
+      "top_holdings": [
+        {
+          "name": "2330 台積電",
+          "weight": 3.3
+        },
+        {
+          "name": "2454 聯發科",
+          "weight": 3.0
+        }
+      ],
+      "ai_diagnosis": {
+        "style_mismatch_flag": false,
+        "mismatch_badge": "名實相符",
+        "plain_summary": "科技股占比 55.9%、台積電 3.3%，0050 重疊 6.3%、最大回撤 -20.59%。",
+        "radar_action_note": "年化波動度 24.12%，留意集中度與回撤風險。"
       }
     },
     {
@@ -4824,12 +4824,12 @@
             "diff_pct": 1.8
           },
           {
-            "stock": "2330 台積電",
-            "diff_pct": -1.5
-          },
-          {
             "stock": "2308 台達電",
             "diff_pct": 1.5
+          },
+          {
+            "stock": "2330 台積電",
+            "diff_pct": -1.5
           },
           {
             "stock": "2454 聯發科",
