@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-04 02:51",
+  "fetched_at": "2026-12-05 02:00",
   "source": "基富通 FundRich TISA 專區",
   "source_url": "https://www.fundrich.com.tw/themeFund/promotionDetail?type=root.TISA.FundList_Web",
   "holdings_as_of": "2026/10/31",
-  "total_count": 103,
+  "total_count": 104,
   "etf_benchmarks": {
     "0050": {
       "2330 台積電": 54.2,
@@ -1553,6 +1553,21 @@
       "id": "NOM174",
       "name": "【TISA級別】野村鴻運基金-TISA類型",
       "issuer": "野村投信",
+      "tisa_type": "TISA級別",
+      "category": "TISA精選基金",
+      "risk_level": "RR4",
+      "ter_pct": 0.0,
+      "rule_note": "基富通 TISA 專區適用標的（享專屬經理費與0手續費優惠）",
+      "tech_exposure_pct": 0.0,
+      "periods_per_year": 252,
+      "prev_holdings": {},
+      "curr_holdings": {},
+      "nav_history": []
+    },
+    {
+      "id": "HUA050",
+      "name": "【TISA級別】華南永昌永昌基金(TISA)",
+      "issuer": "華南永昌投信",
       "tisa_type": "TISA級別",
       "category": "TISA精選基金",
       "risk_level": "RR4",
