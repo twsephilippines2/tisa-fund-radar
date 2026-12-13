@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 02:19",
+  "updated_at": "2026-12-13 02:21",
   "holdings_as_of": "2026/10/31",
   "source": "基富通 FundRich TISA 專區",
   "total_count": 104,
@@ -3495,11 +3495,11 @@
         "removed": [],
         "top_weight_changes": [
           {
-            "stock": "2317 鴻海",
+            "stock": "2308 台達電",
             "diff_pct": -1.8
           },
           {
-            "stock": "2308 台達電",
+            "stock": "2317 鴻海",
             "diff_pct": -1.8
           },
           {
